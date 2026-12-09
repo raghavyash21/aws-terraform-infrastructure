@@ -1,6 +1,7 @@
 # AWS Infrastructure Automation Using Terraform & GitHub Actions
 
 **Owner:** Yash Vardhan Raghav
+Application URL: http://3.224.7.238
 
 ## 1. Project Overview
 
@@ -192,7 +193,7 @@ The successful GitHub Actions deployment reported:
 
 | Output | Deployed value |
 |---|---|
-| AWS Region | `us-east-1` |
+
 | EC2 Instance ID | `i-0c1c143d284ffa533` |
 | Elastic IP | `3.224.7.238` |
 | Application URL | http://3.224.7.238 |
@@ -250,6 +251,6 @@ https://github.com/raghavyash21/aws-terraform-infrastructure
 | Cloud Provider | Amazon Web Services |
 | Infrastructure as Code | Terraform |
 | CI/CD | GitHub Actions |
-| Region | US East (N. Virginia) |
+
 
 ---
