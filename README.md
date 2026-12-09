@@ -197,9 +197,13 @@ The successful GitHub Actions deployment reported:
 |---|---|
 
 | EC2 Instance ID | `i-0c1c143d284ffa533` |
+
 | Elastic IP | `3.224.7.238` |
+
 | Application URL | http://3.224.7.238 |
+
 | Environment | `dev` |
+
 | VPC ID | `vpc-0b664acf32db9a8e4` |
 
 ### Application Landing Page
@@ -256,3 +260,6 @@ https://github.com/raghavyash21/aws-terraform-infrastructure
 
 
 ---
+## Author
+
+### Yash Vardhan Raghav
