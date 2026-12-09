@@ -253,5 +253,3 @@ https://github.com/raghavyash21/aws-terraform-infrastructure
 | Region | US East (N. Virginia) |
 
 ---
-
-**Developed by Yash Vardhan Raghav**
