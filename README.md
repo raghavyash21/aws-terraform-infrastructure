@@ -6,7 +6,7 @@
 
 This project provisions and manages AWS infrastructure using Terraform and automates the deployment process through GitHub Actions.
 
-The infrastructure is deployed in the **US East (N. Virginia) – `us-east-1`** region.
+
 
 The project demonstrates Infrastructure as Code (IaC), reusable Terraform modules, secure remote state management, and CI/CD automation.
 
